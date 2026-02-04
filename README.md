@@ -1,4 +1,4 @@
-# ALSF_submission
+# bipedal walker
 
 bad_reward_shaping_version is the version that use a bad rewarding function.
 
